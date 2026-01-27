@@ -249,7 +249,7 @@ const Header = () => {
       {/* NAVBAR */}
       <nav
         className={`w-full fixed top-0 left-0 h-[70px] flex items-center justify-between
-        px-5 lg:px-8 xl:px-[8%] z-50 text-[12px] transition-all duration-500
+        px-5 lg:px-8 xl:px-[8%] sm:py-[20em] z-50 text-[12px] transition-all duration-500
         ${scrolled ? "backdrop-blur-md shadow-md bg-[#1A1A1A]/80" : "bg-transparent"}`}
       >
         {/* LOGO */}
