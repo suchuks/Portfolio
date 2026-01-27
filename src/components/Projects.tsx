@@ -7,7 +7,7 @@ const projects = [
   { id: 1, title: "ELMI PORTAL", image: "/logo.svg" },
   { id: 2, title: "PORTFOLIO WEBSITE", image: "/success-logo.png" },
   { id: 3, title: "VEST", image: "/logoproduct.svg" },
-  { id: 3, title: "SUCCESS SHIPPING VENTURES", image: "/logoproduct2.svg" },
+  { id: 4, title: "SUCCESS SHIPPING VENTURES", image: "/logoproduct2.svg" }, // fixed duplicate id
 ];
 
 const containerVariants = {
@@ -24,12 +24,20 @@ const cardVariants = {
   show: {
     opacity: 1,
     scale: 1,
-    transition: { type: "spring", stiffness: 150, damping: 15, duration: 0.6 },
+    transition: {
+      type: "spring", // spring animation
+      stiffness: 150,
+      damping: 15,
+    },
   },
   exit: {
     opacity: 0,
     scale: 0.6,
-    transition: { type: "spring", stiffness: 150, damping: 15, duration: 0.6 },
+    transition: {
+      type: "spring",
+      stiffness: 150,
+      damping: 15,
+    },
   },
 };
 
@@ -57,7 +65,7 @@ const Projects = () => {
         variants={containerVariants}
         initial="hidden"
         ref={ref}
-        animate={isInView ? "visible" : "hidden"}
+        animate={isInView ? "show" : "hidden"}
         whileInView="show"
         viewport={{ amount: 0.3, once: false }}
         className="flex flex-col gap-8 sm:gap-10 max-w-md mx-auto"
