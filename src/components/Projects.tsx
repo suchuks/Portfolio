@@ -1,5 +1,5 @@
 "use client";
-i"use client";
+
 import React, { useRef } from "react";
 import { motion, useInView, Variants } from "framer-motion";
 import Image from "next/image";
